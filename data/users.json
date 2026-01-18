@@ -1,0 +1,20 @@
+[
+  {
+    "id": 1,
+    "name": "Dharshan",
+    "email": "dharshan@gmail.com",
+    "status": "Active"
+  },
+  {
+    "id": 2,
+    "name": "Arvind",
+    "email": "data@gmail.com",
+    "status": "Active"
+  },
+  {
+    "id": 3,
+    "name": "Priyanka Mohan",
+    "email": "priyankamohan3108@gmail.com",
+    "status": "Inactive"
+  }
+]
